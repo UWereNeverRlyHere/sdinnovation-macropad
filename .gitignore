@@ -1,0 +1,5 @@
+bin/
+obj/
+app/
+__pycache__/
+publish/
